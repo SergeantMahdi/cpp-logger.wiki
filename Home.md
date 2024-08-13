@@ -59,7 +59,7 @@ int main() {
 }
 ```
 
-###Logging into custom name file:
+### Logging into custom name file:
 you can also set your file name by calling ``` setLoggingFilename("name") ``` and pass a string as an argument.
 
 
