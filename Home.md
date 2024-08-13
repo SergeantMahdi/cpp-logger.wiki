@@ -40,7 +40,7 @@ log->Log(LogLevel::ERROR, "This is an error log")
 
 
 ### Logging in a file:
-the way you can save all of these logs in a file is easy you just have to set ``` setLoggingStatus(true); ``` and info you set it ``` false ```, file logging will be disabled.
+the way you can save all of these logs in a file is easy you just have to set ``` setLoggingStatus(true); ``` and to stopping it set the function to ``` false ```.
 
 > [!Note]
 > The default name of log file is **log.log**
