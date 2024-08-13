@@ -1,6 +1,6 @@
 # Welcome to the CPP_Logger wiki!
 
-My goal in this project is to make industrial standard Logging system for C++ and also make a fancy features for developers to let them debug their code easier.
+My goal in this project is to make a industrial standard Logging system for C++ and also make fancy features for developers to let them debug their code easier.
 This project won't be perfect without your help so feel free to contribute in this project 😊❤️.
 
 
