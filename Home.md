@@ -6,15 +6,13 @@ This project won't be perfect without your help so feel free to contribute in th
 
 ## How to use this library:
 
-### make an object for logger class:
-
-because the Logger is a single tone you have to make an instance with ```Logger::initiLogger() ```
+### make an object for SyncLogging class:
 
 ```CPP
-#include "Logger.h"
+#include "SyncLogging.h"
 int main(){
 
-Logger* log = Logger::initLogger();
+SyncLogging logger;
 
 }
 ```
@@ -28,19 +26,19 @@ if you want only log data and errors on the console not in a file you can easily
 
 
 ```CPP
-#include "Logger.h"
+#include "SyncLogging.h"
 
 int main(){
 
-Logger* log = Logger::initLogger();
+SyncLogging logger;
 
-log->Log(LogLevel::ERROR, "This is an error log") 
+logger.Log(LogLevel::ERROR, "This is an error log") 
 }
 ```
 
 
 ### Logging in a file:
-the way you can save all of these logs in a file is easy you just have to set ``` setLoggingStatus(true); ``` and to stopping it set the function to ``` false ```.
+the way you can save all of these logs in a file is easy you just have to set ``` setSaveLogFileStatus(true); ``` and to stopping it set the function to ``` false ```.
 
 > [!Note]
 > The default name of log file is **log.log**
@@ -49,31 +47,33 @@ the way you can save all of these logs in a file is easy you just have to set ``
 
 int main() {
 
-	Logger* log = Logger::initLogger();
+//make an instance
+SyncLogging logger;
 
-	log->setLoggingStatus(true); 
+logger.setSaveLogFileStatus(true); //start logging into the file
 
-	log->Log(LogLevel::ERROR, "This is an error log"); 
+logger.Log(LogLevel::ERROR, "This is an error log"); //default filename is Log.log
 
-	log->setLoggingStatus(false);
+logger.setSaveLogFileStatus(false); //Stop logging into the file
 }
 ```
 
 ### Logging into custom name file:
-you can also set your file name by calling ``` setLoggingFilename("name") ``` and pass a string as an argument.
+you can also set your file name by calling ``` setFileName("name") ``` and pass a string as an argument.
 
 
 ```CPP
 int main() {
 
-	Logger* log = Logger::initLogger();
+//make an instance
+SyncLogging logger;
 
-	log->setLoggingStatus(true);
+logger.setFileName("Logging"); // add your custom name for log file
 
-	log->setLoggingFilename("Logging");
+logger.setSaveLogFileStatus(true); //start logging into the file
 
-	log->Log(LogLevel::ERROR, "This is an error log");
-
-	log->setLoggingStatus(false);
+logger.Log(LogLevel::ERROR, "This is an error log");
+	
+logger.setSaveLogFileStatus(false); //Stop logging into the file
 }
 ```
